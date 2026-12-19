@@ -7,3 +7,4 @@ matplotlib
 ipykernel
 streamlit
 plotly
+pyfixest
